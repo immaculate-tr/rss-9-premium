@@ -1,11 +1,10 @@
-
 {
   "sources": [
     {
-      "name": "Güncel",
-      "feed_url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+      "name": "Gündem",
+      "feed_url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "language": "tr",
-      "category": "Türkiye",
+      "category": "Gündem",
       "enabled": true,
       "headline_display_allowed": true,
       "redistribution_allowed": true,
