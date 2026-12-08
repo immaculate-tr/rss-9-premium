@@ -6,9 +6,11 @@
       "feed_url": "https://www.birgun.net/rss/kategori/guncel-7",
       "language": "tr",
       "category": "Dünya ve Gündem",
-      "enabled": false,
-      "redistribution_allowed": false,
-      "full_text_allowed": true
+      "enabled": true,
+      "headline_display_allowed": true,
+      "redistribution_allowed": true,
+      "full_text_allowed": true,
+      "permission_note": "Tam metin yeniden yayınlama izni kullanıcı tarafından alındı."
     }
   ]
 }
