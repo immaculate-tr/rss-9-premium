@@ -1,10 +1,10 @@
 {
   "sources": [
     {
-      "name": "Gündem",
-      "feed_url": "https://www.aa.com.tr/tr/rss/",
+      "name": "Doğrulamalar",
+      "feed_url": "https://www.dogrula.org/feed/",
       "language": "tr",
-      "category": "Gündem",
+      "category": "Doğrulamalar",
       "enabled": true,
       "headline_display_allowed": true,
       "redistribution_allowed": true,
