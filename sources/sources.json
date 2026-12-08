@@ -2,10 +2,10 @@
 {
   "sources": [
     {
-      "name": "BirGün Güncel",
-      "feed_url": "https://www.birgun.net/rss/kategori/guncel-7",
+      "name": "Güncel",
+      "feed_url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "language": "tr",
-      "category": "Dünya ve Gündem",
+      "category": "Türkiye",
       "enabled": true,
       "headline_display_allowed": true,
       "redistribution_allowed": true,
