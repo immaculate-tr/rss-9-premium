@@ -1,10 +1,10 @@
 {
   "sources": [
     {
-      "name": "Doğrulamalar",
-      "feed_url": "https://www.dogrula.org/feed/",
+      "name": "Trend",
+      "feed_url": "https://trends.google.com/trending/rss?geo=TR",
       "language": "tr",
-      "category": "Doğrulamalar",
+      "category": "Trend",
       "enabled": true,
       "headline_display_allowed": true,
       "redistribution_allowed": true,
