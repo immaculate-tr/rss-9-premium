@@ -1,6 +1,13 @@
 name: RSS 9.0 Premium Publisher
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "sources/**"
+      - "engine/**"
+      - ".github/workflows/publish.yml"
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
