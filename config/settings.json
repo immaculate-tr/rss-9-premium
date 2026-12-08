@@ -1,3 +1,4 @@
+
 {
   "site_title": "RSS 9.0 Premium",
   "site_link": "https://example.github.io/rss-9-premium/",
@@ -11,4 +12,4 @@
   "maximum_meta_chars": 160,
   "require_explicit_redistribution_permission": true,
   "require_full_text_permission": true
-}\n
+}
