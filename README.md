@@ -1,30 +1,27 @@
-# RSS 9.0 Premium
+# RSS 9.0 Premium — Dünya ve Gündem
 
-GitHub Actions + GitHub Pages ile tek kalıcı yayın çıktısı `rss.xml` olan, Blogger uyumlu RSS yayın altyapısı.
+Bu sürüm, izin verilen kaynakların RSS akışlarından yalnızca başlık, kısa RSS açıklaması, kaynak adı ve orijinal haber bağlantısını alır. Haber sayfalarını taramaz, tam metin kopyalamaz ve içerik uydurmaz.
 
-## Önemli telif ve doğruluk ilkeleri
-- `sources/sources.json` başlangıçta boş/kapalıdır. BBC Türkçe otomatik olarak etkinleştirilmez.
-- Bir kaynağın RSS'ine erişebilmek, içeriğini yeniden yayınlama izni anlamına gelmez.
-- Kaynak için `redistribution_allowed: true` ve `full_text_allowed: true` yalnızca yazılı izin/lisans doğrulandıktan sonra ayarlanmalıdır.
-- Motor, kaynakta bulunmayan bilgileri uydurmaz ve haber metnini otomatik olarak eş anlamlılarla değiştirip "özgün" diye sunmaz.
-- İzinli kaynakta tam metin 700 kelimenin altındaysa kayıt yayınlanmaz. 700 kelimeye ulaşmak için dolgu metin eklenmez.
-- Üretken yapay zekâ API'si veya harici ücretli API kullanılmaz.
+## Kaynak politikası
+- Birleşmiş Milletler Cenevre Ofisi'nin RSS sayfası, akışlarının en güncel haberleri başka bir web sitesinde göstermek için kullanılabileceğini belirtiyor.
+- BBC Türkçe kapalı kalır. İşletme/kurumsal kullanım için BBC'den ayrıca izin alınmalıdır.
+- RSS erişimi tek başına tam metin, görsel veya yeniden yayınlama lisansı anlamına gelmez.
+- Kaynak özetleri, kaynak dilinde gösterilir. Bu API'siz sürüm otomatik Türkçe çeviri veya özgün makale yazımı yapmaz.
 
 ## Çıktı
-Pages dağıtımında yalnızca `rss.xml` yayınlanır. Kaynak kodu GitHub deposunda kalır; Pages artifact'ine kopyalanmaz. `rss.xml` önceki yayınla birleştirilir; kalıcı JSON/veritabanı oluşturulmaz.
+`https://immaculate-tr.github.io/rss-9-premium/rss.xml`
+
+## Güncelleme
+- GitHub deposunda `main` dalında `config/`, `sources/`, `engine/` veya workflow dosyası değişince otomatik çalışır.
+- Ayrıca altı saatte bir zamanlanmış çalışır.
+- `Actions` sekmesinden elle de çalıştırılabilir.
 
 ## Kurulum
-1. Yeni GitHub deposu oluştur: `rss-9-premium`.
-2. Bu paketteki dosyaları deponun köküne yükle.
-3. GitHub > Settings > Pages > Build and deployment bölümünde **GitHub Actions** seç.
-4. Actions sekmesinde `RSS 9.0 Premium Publisher` iş akışını çalıştır.
-5. Kaynakların kullanım ve yeniden yayınlama izinlerini doğrulamadan kaynakları etkinleştirme.
+GitHub deposunda aşağıdaki dört dosyanın içeriğini bu paketteki dosyalarla değiştirin:
+1. `engine/publisher.py`
+2. `config/settings.json`
+3. `sources/sources.json`
+4. `.github/workflows/publish.yml`
 
-## Kaynak ekleme
-`sources/sources.json` içindeki örnek şemaya göre yalnızca açıkça izinli kaynak eklenebilir. BBC Türkçe varsayılan olarak kapalıdır.
-
-## Zamanlama
-İş akışı 6 saatte bir çalışır. GitHub Actions zamanlamaları yoğunluk nedeniyle gecikebilir; kesin zaman garantisi değildir.
-
-## Sınırlar
-Bu sürüm bir RSS toplayıcı/yayınlayıcı ve kalite kapısıdır; kendi başına insan editör kalitesinde yeni makale yazan bir yapay zekâ değildir. 700+ kelimelik özgün makale üretimi için izinli kaynak materyali ve ayrı bir editoryal üretim motoru gerekir. Ücretsiz ve API'siz sürüm, doğrulanmamış içerik uydurmak yerine uygun olmayan kaydı reddeder.
+Her dosyayı kendi aynı yolunda tutun. `requirements.txt` dosyasındaki `feedparser==6.0.11` satırını değiştirmeyin.
+GitHub Pages > Build and deployment > Source ayarı `GitHub Actions` olmalıdır.
