@@ -2,7 +2,7 @@
   "sources": [
     {
       "name": "Gündem",
-      "feed_url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "feed_url": "https://www.aa.com.tr/tr/rss/",
       "language": "tr",
       "category": "Gündem",
       "enabled": true,
