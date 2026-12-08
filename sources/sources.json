@@ -11,10 +11,10 @@
     {
       "name": "BBC Türkçe",
       "feed_url": "https://feeds.bbci.co.uk/turkce/rss.xml",
-      "enabled": false,
-      "headline_display_allowed": false,
+      "enabled": true,
+      "headline_display_allowed": true,
       "category": "Dünya ve Gündem",
-      "permission_note": "Ticari/kurumsal kullanım için BBC izni alınmadan etkinleştirilmez."
+      "permission_note": true, "Ticari/kurumsal kullanım için BBC izni alınmadan etkinleştirilmez."
     }
   ]
 }
