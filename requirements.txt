@@ -1,1 +1,1 @@
-feedparser==6.0.11\n
+feedparser==6.0.11
