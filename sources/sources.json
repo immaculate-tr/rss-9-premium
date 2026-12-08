@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "name": "BBC Türkçe",
+      "feed_url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+      "enabled": false,
+      "redistribution_allowed": false,
+      "full_text_allowed": false,
+      "permission_note": "Yazılı yeniden yayınlama ve tam metin kullanım izni doğrulanmadan etkinleştirmeyin."
+    }
+  ]
+}\n
