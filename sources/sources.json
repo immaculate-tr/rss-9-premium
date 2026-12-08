@@ -1,9 +1,14 @@
+
 {
-  "name": "BirGün Güncel",
-  "feed_url": "https://www.birgun.net/rss/kategori/guncel-7",
-  "language": "tr",
-  "category": "Dünya ve Gündem",
-  "enabled": false,
-  "redistribution_allowed": false,
-  "full_text_allowed": false
+  "sources": [
+    {
+      "name": "BirGün Güncel",
+      "feed_url": "https://www.birgun.net/rss/kategori/guncel-7",
+      "language": "tr",
+      "category": "Dünya ve Gündem",
+      "enabled": false,
+      "redistribution_allowed": false,
+      "full_text_allowed": true
+    }
+  ]
 }
