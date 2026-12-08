@@ -1,0 +1,14 @@
+{
+  "site_title": "RSS 9.0 Premium",
+  "site_link": "https://example.github.io/rss-9-premium/",
+  "feed_description": "İzinli kaynaklardan hazırlanan tam içerikli Türkçe yayın akışı.",
+  "output_file": "rss.xml",
+  "max_items": 50,
+  "minimum_words": 700,
+  "minimum_title_chars": 50,
+  "maximum_title_chars": 60,
+  "minimum_meta_chars": 120,
+  "maximum_meta_chars": 160,
+  "require_explicit_redistribution_permission": true,
+  "require_full_text_permission": true
+}\n
