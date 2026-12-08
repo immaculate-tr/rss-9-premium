@@ -1,13 +1,20 @@
-
 {
   "sources": [
+    {
+      "name": "Birleşmiş Milletler Cenevre Ofisi",
+      "feed_url": "https://www.ungeneva.org/news-media/press-items-list/rss.xml",
+      "enabled": true,
+      "headline_display_allowed": true,
+      "category": "Dünya ve Gündem",
+      "permission_note": "UN Geneva RSS sayfası, RSS akışlarının en güncel haberleri kişisel web sitesinde göstermekte kullanılabileceğini belirtiyor. Yalnızca RSS başlığı, kısa RSS açıklaması ve orijinal bağlantı gösterilir; tam metin kopyalanmaz."
+    },
     {
       "name": "BBC Türkçe",
       "feed_url": "https://feeds.bbci.co.uk/turkce/rss.xml",
       "enabled": false,
-      "redistribution_allowed": false,
-      "full_text_allowed": false,
-      "permission_note": "Yazılı yeniden yayınlama ve tam metin kullanım izni doğrulanmadan etkinleştirmeyin."
+      "headline_display_allowed": false,
+      "category": "Dünya ve Gündem",
+      "permission_note": "Ticari/kurumsal kullanım için BBC izni alınmadan etkinleştirilmez."
     }
   ]
 }
