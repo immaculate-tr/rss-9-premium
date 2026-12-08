@@ -1,8 +1,8 @@
 {
-  "site_title": "RSS 9.0 Premium | Dünya ve Gündem",
-  "site_link": "https://immaculate-tr.github.io/rss-9-premium/",
-  "feed_description": "Dünya ve gündem haberleri: kaynak başlıkları, RSS özetleri ve doğrudan haber bağlantıları.",
+  "site_title": "BoardBlog | Rss Akışı",
+  "site_link": "https://immaculate-tr.github.io/rss-9-premium/rss.xml",
+  "feed_description": "RSS haberleri ve bağlantıları.",
   "output_file": "rss.xml",
   "max_items": 50,
-  "summary_max_chars": 500
+  "summary_max_chars": 99999
 }
